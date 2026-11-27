@@ -34,7 +34,7 @@ app.get("/weather", async (req, res) => {
         }
 
         const response = await axios.get(
-            `https://api.openweathermap.org/data/2.5/weather`,
+            `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}`,
             {
                 params: {
                     q: city,
